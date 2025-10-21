@@ -1,0 +1,1 @@
+/usr/bin/cc  -Wall -Wno-overloaded-virtual  -D_REENTRANT -O3 -DNDEBUG -rdynamic -Xlinker --dependency-file=CMakeFiles/tidy.dir/link.d CMakeFiles/tidy.dir/console/tidy.c.o -o tidy  libtidy.a

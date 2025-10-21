@@ -18,6 +18,8 @@
 #include "language_zh_cn.h"
 #include "language_fr.h"
 #include "language_de.h"
+/* Kurdish */
+#include "language_ku.h"
 #endif
 
 
@@ -29,7 +31,8 @@ typedef struct {
     Bool manually_set;
     languageDefinition *currentLanguage;
     languageDefinition *fallbackLanguage;
-    languageDefinition *languages[9];
+    /* Increased capacity to allow adding new languages. */
+    languageDefinition *languages[12];
 } tidyLanguagesType;
 
 
@@ -53,6 +56,7 @@ static tidyLanguagesType tidyLanguages = {
         &language_zh_cn,
         &language_fr,
         &language_de,
+        &language_ku,
 #endif
         NULL /* This array MUST be null terminated. */
     }
@@ -216,6 +220,8 @@ static const tidyLocaleMapItemImpl localeMappings[] = {
     { "tur",                    "tr-tr" },
     { "turkey",                 "tr-tr" },
     { "turkish",                "tr"    },
+    { "kur",                    "ku"    },
+    { "kurdish",                "ku"    },
     { "twn",                    "zh_tw" },
     { "uk",                     "en_gb" },
     { "united kingdom",         "en_gb" },
